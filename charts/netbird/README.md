@@ -1,6 +1,6 @@
 # netbird
 
-![Version: 0.3.27](https://img.shields.io/badge/Version-0.3.27-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.84.0](https://img.shields.io/badge/AppVersion-0.84.0-informational?style=flat-square)
+![Version: 0.3.27](https://img.shields.io/badge/Version-0.3.27-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.84.1](https://img.shields.io/badge/AppVersion-0.84.1-informational?style=flat-square)
 
 Self-hosted NetBird mesh VPN — management, signal, relay, and dashboard.
 
@@ -161,4 +161,3 @@ Self-hosted NetBird mesh VPN — management, signal, relay, and dashboard.
 | store.engine | string | `"sqlite"` | Storage engine: sqlite (default), postgres, or mysql |
 | store.mysql.dsn | string | `""` | MySQL DSN for main datastore (injected as NB_STORE_ENGINE_MYSQL_DSN env var) |
 | store.postgres.dsn | string | `""` | PostgreSQL DSN for main datastore (injected as NB_STORE_ENGINE_POSTGRES_DSN env var) |
-
