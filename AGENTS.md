@@ -123,7 +123,7 @@ Ensure the following tools are available on your system path:
 - `helm` with `helm unittest` plugin
 - `ct` (chart-testing)
 - `kubeconform`
-- `helm-docs`
+- `helm-docs`, at the version `.github/workflows/ci.yaml` installs: its output changes between releases, and the `fixture` job fails on any diff
 - `helm schema` plugin
 - `actionlint`
 - `yamllint`

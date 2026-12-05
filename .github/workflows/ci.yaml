@@ -105,8 +105,8 @@ jobs:
 
       - name: Install chart tools
         run: |
-          go install github.com/norwoodj/helm-docs/cmd/helm-docs@latest
-          go install github.com/yannh/kubeconform/cmd/kubeconform@latest
+          go install github.com/norwoodj/helm-docs/cmd/helm-docs@v1.15.1
+          go install github.com/yannh/kubeconform/cmd/kubeconform@v0.8.0
           echo "$HOME/go/bin" >> "$GITHUB_PATH"
           helm plugin install https://github.com/losisin/helm-values-schema-json --version v2.4.0 --verify=false || true
           helm plugin install https://github.com/helm-unittest/helm-unittest --verify=false || true
@@ -151,8 +151,8 @@ jobs:
 
       - name: Install chart tools
         run: |
-          go install github.com/norwoodj/helm-docs/cmd/helm-docs@latest
-          go install github.com/yannh/kubeconform/cmd/kubeconform@latest
+          go install github.com/norwoodj/helm-docs/cmd/helm-docs@v1.15.1
+          go install github.com/yannh/kubeconform/cmd/kubeconform@v0.8.0
           echo "$HOME/go/bin" >> "$GITHUB_PATH"
           helm plugin install https://github.com/losisin/helm-values-schema-json --version v2.4.0 --verify=false || true
           helm plugin install https://github.com/helm-unittest/helm-unittest --verify=false || true
