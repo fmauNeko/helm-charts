@@ -37,6 +37,15 @@
       "datasourceTemplate": "docker",
       "depNameTemplate": "ghcr.io/netbirdio/helm-charts/netbird-operator",
       "versioningTemplate": "docker"
+    },
+    {
+      "description": "Track Go tools pinned with go install in workflows. depName is the github.com/<owner>/<repo> module path",
+      "customType": "regex",
+      "managerFilePatterns": ["/^\\.github/workflows/[^/]+\\.ya?ml$/"],
+      "matchStrings": [
+        "go install (?<depName>github\\.com/[^/\\s]+/[^/\\s@]+)(?:/[^@\\s]+)?@(?<currentValue>v\\d[^\\s]*)"
+      ],
+      "datasourceTemplate": "go"
     }
   ],
   "packageRules": [

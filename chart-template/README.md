@@ -18,4 +18,3 @@ Template for new Helm charts. Copy to charts/<name>/ and customize.
 | service.port | int | `80` | Service port |
 | service.type | string | `"ClusterIP"` | Kubernetes Service type |
 | tolerations | list | `[]` | Tolerations for pod scheduling |
-

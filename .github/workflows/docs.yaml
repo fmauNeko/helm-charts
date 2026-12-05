@@ -31,7 +31,7 @@ jobs:
 
       - name: Install chart tools
         run: |
-          go install github.com/norwoodj/helm-docs/cmd/helm-docs@latest
+          go install github.com/norwoodj/helm-docs/cmd/helm-docs@v1.15.1
           echo "$HOME/go/bin" >> "$GITHUB_PATH"
           helm plugin install https://github.com/losisin/helm-values-schema-json --version v2.4.0 --verify=false || true
 
