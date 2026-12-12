@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.30](https://github.com/fmauNeko/helm-charts/compare/netbird-v0.3.29...netbird-v0.3.30) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update curlimages/curl to v8.24.0 ([#266](https://github.com/fmauNeko/helm-charts/issues/266)) ([8db5b00](https://github.com/fmauNeko/helm-charts/commit/8db5b00a4b8e4a784b2b0f388e5d4652e1681ee5))
+* **deps:** update netbirdio/management to v0.85.1 ([#270](https://github.com/fmauNeko/helm-charts/issues/270)) ([4e11b1e](https://github.com/fmauNeko/helm-charts/commit/4e11b1e277a67608a577f9b9121aad42a7868651))
+
 ## [0.3.29](https://github.com/fmauNeko/helm-charts/compare/netbird-v0.3.28...netbird-v0.3.29) (2026-12-08)
 
 
