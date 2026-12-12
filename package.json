@@ -13,7 +13,7 @@
     "@commitlint/config-conventional": "21.3.0",
     "@commitlint/cz-commitlint": "21.3.0",
     "@commitlint/types": "21.3.0",
-    "commitizen": "5.1.0",
+    "commitizen": "6.0.0",
     "husky": "9.1.7",
     "prettier": "3.10.2"
   },
