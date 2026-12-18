@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.31](https://github.com/fmauNeko/helm-charts/compare/netbird-v0.3.30...netbird-v0.3.31) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update netbirdio/dashboard to v2.103.0 ([#283](https://github.com/fmauNeko/helm-charts/issues/283)) ([42774c6](https://github.com/fmauNeko/helm-charts/commit/42774c6fc79bcff719ce721db4b4fde7efd78fb7))
+* **deps:** update netbirdio/dashboard to v2.103.1 ([#284](https://github.com/fmauNeko/helm-charts/issues/284)) ([38624a4](https://github.com/fmauNeko/helm-charts/commit/38624a44df989680bfc73f5256c3a2de609ac3e8))
+* **deps:** update netbirdio/management to v0.85.2 ([#279](https://github.com/fmauNeko/helm-charts/issues/279)) ([dc46a9c](https://github.com/fmauNeko/helm-charts/commit/dc46a9c8ffb51bb70ae20f4d7a1d61c73bc3eec3))
+
 ## [0.3.30](https://github.com/fmauNeko/helm-charts/compare/netbird-v0.3.29...netbird-v0.3.30) (2026-12-17)
 
 
